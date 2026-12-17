@@ -113,7 +113,6 @@ python main.py
 
 
 ```
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/71cbec86529e4e8a811fc333a298cfce.png)
 
 ### 💡 详细教程
 
@@ -123,7 +122,6 @@ python main.py
 4. **数据集转换**：选择源格式（VOC/COCO） $\rightarrow$ 设置切分比例 $\rightarrow$ 一键导出标准 YOLO 数据集。
 
 ---
-![在这里插入图片描述](https://i-blog.csdnimg.cn/direct/eaa51160a2d94332ac7f73853699c051.png)
 
 ## ⚠️ 注意事项
 
